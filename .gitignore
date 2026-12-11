@@ -1,0 +1,24 @@
+# Artefactos generados localmente
+data/output/*.parquet
+data/output/*.csv
+
+# Bases de datos embebidas (no subir binarios)
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+
+# Entornos virtuales y cache Python / Pytest
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Variables de entorno y editores
+.env
+.vscode/
+.idea/
+.DS_Store

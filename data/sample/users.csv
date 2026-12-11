@@ -1,0 +1,51 @@
+user_id,signup_date,segment,region
+U001,2025-02-01,Small Business,Buenos Aires
+U002,2025-02-28,Enterprise,Cordoba
+U003,2025-02-05,Consumer,Rosario
+U004,2025-09-25,Small Business,Mendoza
+U005,2025-07-24,Enterprise,Buenos Aires
+U006,2025-01-02,Consumer,Cordoba
+U007,2025-05-20,Small Business,Rosario
+U008,2025-01-12,Enterprise,Mendoza
+U009,2025-07-11,Consumer,Buenos Aires
+U010,2025-10-20,Small Business,Cordoba
+U011,2025-10-27,Enterprise,Rosario
+U012,2025-07-19,Consumer,Mendoza
+U013,2025-04-03,Small Business,Buenos Aires
+U014,2025-09-21,Enterprise,Cordoba
+U015,2025-08-18,Consumer,Rosario
+U016,2025-04-24,Small Business,Mendoza
+U017,2025-07-16,Enterprise,Buenos Aires
+U018,2025-04-09,Consumer,Cordoba
+U019,2025-10-24,Small Business,Rosario
+U020,2025-03-16,Enterprise,Mendoza
+U021,2025-09-27,Consumer,Buenos Aires
+U022,2025-02-21,Small Business,Cordoba
+U023,2025-08-28,Enterprise,Rosario
+U024,2025-08-04,Consumer,Mendoza
+U025,2025-02-15,Small Business,Buenos Aires
+U026,2025-06-19,Enterprise,Cordoba
+U027,2025-05-22,Consumer,Rosario
+U028,2025-06-26,Small Business,Mendoza
+U029,2025-02-21,Enterprise,Buenos Aires
+U030,2025-07-09,Consumer,Cordoba
+U031,2025-04-04,Small Business,Rosario
+U032,2025-01-05,Enterprise,Mendoza
+U033,2025-01-24,Consumer,Buenos Aires
+U034,2025-02-28,Small Business,Cordoba
+U035,2025-02-14,Enterprise,Rosario
+U036,2025-09-25,Consumer,Mendoza
+U037,2025-07-15,Small Business,Buenos Aires
+U038,2025-08-17,Enterprise,Cordoba
+U039,2025-02-13,Consumer,Rosario
+U040,2025-08-27,Small Business,Mendoza
+U041,2026-03-08,Enterprise,Buenos Aires
+U042,2026-02-05,Consumer,Cordoba
+U043,2026-05-07,Small Business,Rosario
+U044,2026-03-20,Enterprise,Mendoza
+U045,2026-03-25,Consumer,Buenos Aires
+U046,2026-10-03,Small Business,Cordoba
+U047,2026-11-11,Enterprise,Rosario
+U048,2026-11-14,Consumer,Mendoza
+U049,2026-11-02,Small Business,Buenos Aires
+U050,2026-11-13,Enterprise,Cordoba
